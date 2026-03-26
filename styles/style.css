@@ -1,0 +1,101 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+h1{
+    color: #03045e;
+}
+#caixa {
+    background-color: #ffffff;
+    margin: 100px auto;
+    width: 350px;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+#input-tarefa{
+    width: 70%;
+    margin: 15px ;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+#botao-adicionar{
+    border: 1px solid rgb(102, 102, 102);
+    border-radius: 5px;
+    padding: 10px;
+    cursor:pointer;
+    background-color: #03045e;
+    color: white;
+}
+#botao-adicionar:hover{
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 10px;
+    cursor:pointer;
+    background-color: #0096c7;
+    color: black;
+}
+
+.botao-remover{
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+#lista-tarefas li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #eee;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+#lista-tarefas{
+    padding: 0;
+}
+
+#contador{
+    margin-top: 10px;
+    font-size: 14px;
+    color: #03045e;
+    font-weight: 500;
+}
+
+#botao-limpar{
+    margin-top: 8px;
+    padding: 6px 10px;
+    border: 1px solid rgb(102, 102, 102);
+    border-radius: 5px;
+    background-color: #ffffff;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+#botao-limpar:hover{
+    background-color: #ffccd5;
+    border: 1px solid #ff4d6d;
+}
+
+#lista-tarefas li span{
+    cursor: pointer;
+    flex: 1;
+    text-align: left;
+}
+
+#lista-tarefas li span:hover{
+    color: #0096c7;
+}
